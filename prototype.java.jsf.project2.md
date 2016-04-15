@@ -8,7 +8,7 @@ Protótipo criado para testar as seguintes tecnologias:
 
 Para o armazenamento dos dados está sendo utilizado o PostgreSQL. O deploy do projeto está sendo feito no servidor de aplicação Glassfish 4.1 que contém também a configuração para controlar as conexões do sistema com o banco de dados conforme os passos a seguir:
     
-**Passo 1:** Criar um pool de conexões. Para isso basta ir na opção _Resources > JDBC > JDBC Connection Pools_ e escolher a opção _New_ conforme demonstra a Figura 1.
+**Passo 1:** Criar um pool de conexões. Para isso basta navegar até a opção _Resources > JDBC > JDBC Connection Pools_ e clicar na opção _New_ conforme demonstra a Figura 1.
     
 ![Figura 1](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_1.png)
 _Figura 1_
@@ -18,7 +18,7 @@ _Figura 1_
 ![Figura 2](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_2.png)
 _Figura 2_
 
-**Passo 3:** Após informar os dados pressione o botão _Next_ e preenche o restante das informações conforme a Figura 3, 4 e 5.
+**Passo 3:** Após informar os dados pressione o botão _Next_ e preenche o restante das informações conforme a Figura 3, 4 e 5 para finalizar a criação do _JDBC Connections Pool_.
 
 ![Figura 3](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_3_part_1.png)
 _Figura 3_
@@ -26,7 +26,12 @@ _Figura 3_
 ![Figura 4](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_3_part_2.png)
 _Figura 4_
 
-![Figura 4](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_3_part_3.png)
-_Figura 4_
+![Figura 5](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_3_part_3.png)
+_Figura 5_
+
+**Passo 4:** Em seguida é necessário criar um _JDBC Resources_ com referência para o _JDBC Connections Pool_ criado anteriormente. Para isso bastar navegar até a opção _Resources > JDBC > JDBC Resources_ e clicar na opção _New_ conforme demonstra a Figura 6.
+
+![Figura 6](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_4.png)
+_Figura 6_
 
 
