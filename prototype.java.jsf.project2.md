@@ -6,9 +6,9 @@ Protótipo criado para testar as seguintes tecnologias:
 * CDI (Jersey)
 * JPA (Eclipse Link)
 
-Para o armazenamento dos dados está sendo utilizado o banco de dados PostgreSQL. O deploy do projeto está sendo feito no servidor de aplicação Glassfish 4.1 que contém também a configuração para controlar as conexões do sistema com o banco de dados conforme os passos a seguir:
+Para o armazenamento dos dados está sendo utilizado o banco de dados PostgreSQL. O _deploy_ do projeto está sendo feito no servidor de aplicação Glassfish 4.1 que contém também a configuração para controlar as conexões do sistema com o banco de dados conforme os passos a seguir:
     
-**Passo 1:** Criar um pool de conexões. Para isso basta navegar até a opção _Resources > JDBC > JDBC Connection Pools_ e clicar na opção _New_ conforme demonstra a Figura 1.
+**Passo 1:** Criar um _JDBC Connections Pool_ através da opção _Resources > JDBC > JDBC Connection Pools_ e clicar na opção _New_ conforme demonstra a Figura 1.
     
 ![Figura 1](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_1.png)
 _Figura 1_
