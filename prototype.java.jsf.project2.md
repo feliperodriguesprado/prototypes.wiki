@@ -47,3 +47,8 @@ Para utilizar a conexão através do sistema basta adicionar no arquivo de confi
 _Figura 8_
 
 É necessário também adicionar o _driver JDBC_ do PostgreSQL no Glassfish, para isso basta fazer o download do _driver JDBC_ e colocá-lo dentro da pasta `glassfish/glassfish4/glassfish/modules/autostart`.
+
+
+# Referências
+https://luizgustavoss.wordpress.com/2010/03/17/criando-um-datasource-mysql-no-glassfish/
+http://www.postgresql.org/docs/7.4/static/jdbc-datasource.html
