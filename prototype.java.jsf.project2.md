@@ -1,6 +1,6 @@
 Protótipo criado para testar as seguintes tecnologias:
 
-* JSF
+* JSF (Mojarra)
 * Primefaces
 * Bean validation (Hibernate)
 * CDI (Weld)
