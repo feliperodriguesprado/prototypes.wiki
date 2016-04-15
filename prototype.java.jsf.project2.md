@@ -6,4 +6,4 @@ Protótipo criado para testar as seguintes tecnologias:
 * CDI (Jersey)
 * JPA (Eclipse Link)
 
-O deploy do projeto está sendo feito através do servidor de aplicação Glassfish.
+Para o armazenamento dos dados está sendo utilizado o PostgreSQL. O deploy do projeto está sendo feito no servidor de aplicação Glassfish 4.1 que contém também a configuração para controlar as conexões do sistema com o banco de dados.
