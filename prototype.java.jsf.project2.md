@@ -34,4 +34,7 @@ _Figura 5_
 ![Figura 6](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_4.png)
 _Figura 6_
 
+**Passo 5:** Por fim basta preencher as informações conforme demonstra a Figura 7.
 
+![Figura 7](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_5.png)
+_Figura 7_
