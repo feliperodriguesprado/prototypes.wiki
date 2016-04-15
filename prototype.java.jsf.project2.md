@@ -41,7 +41,7 @@ _Figura 6_
 ![Figura 7](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_5.png)
 _Figura 7_
 
-Para utilizar a conexão através do sistema basta adicionar no arquivo de configuração do JPA na _tag_ `<jta-data-source>` o nome informado no campo _JNDI Name_ realizado no **Passo 5** conforme a Figura 8.
+Para utilizar a conexão através do sistema basta adicionar no arquivo de configuração do JPA na _tag_ `<jta-data-source>` o nome informado no campo _JNDI Name_ do **Passo 5**, conforme demonstra a Figura 8.
 
 ![Figura 8](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/jpa_configuration_file.png)
 _Figura 8_
