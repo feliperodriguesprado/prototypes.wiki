@@ -29,6 +29,8 @@ _Figura 4_
 ![Figura 5](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_3_part_3.png)
 _Figura 5_
 
+As propriedades informadas na Figura 5 foram baseadas na documentação do PostgreSQL, [clique aqui](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/connection_pools_and_data_sources.pdf) para acessar.
+
 **Passo 4:** Em seguida é necessário criar um _JDBC Resources_ com referência para o _JDBC Connections Pool_ criado anteriormente. Para isso bastar navegar até a opção _Resources > JDBC > JDBC Resources_ e clicar na opção _New_ conforme demonstra a Figura 6.
 
 ![Figura 6](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_4.png)
