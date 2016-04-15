@@ -38,3 +38,10 @@ _Figura 6_
 
 ![Figura 7](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_5.png)
 _Figura 7_
+
+Para utilizar a conexão através do sistema basta adicionar no arquivo de configuração do JPA o nome informado no  campo _JNDI Name_ realizado no **Passo 5** na _tag_ `<jta-data-source>` conforme a Figura 8.
+
+![Figura 8](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/jpa_configuration_file.png)
+_Figura 8_
+
+É necessário também adicionar o _driver JDBC_ do PostgreSQL no Glassfish, para isso basta fazer o download do _driver JDBC_ e colocá-lo dentro da pasta `glassfish/glassfish4/glassfish/modules/autostart`.
