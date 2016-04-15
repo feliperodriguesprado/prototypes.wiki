@@ -10,6 +10,8 @@ Para o armazenamento dos dados está sendo utilizado o PostgreSQL. O deploy do p
 
 **Passo 1:** Criar um pool de conexões. Para isso basta ir na opção _Resources > JDBC > JDBC Connection Pools_ e escolher a opção _New_ conforme demonstra a Figura 1.
 
+![Figura 1](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_1.png)
+
 
 
 
