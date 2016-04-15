@@ -18,7 +18,7 @@ _Figura 1_
 ![Figura 2](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_2.png)
 _Figura 2_
 
-**Passo 3:** Após informar os dados pressione o botão _Next_ e preenche o restante das informações conforme a Figura 3, 4 e 5 para finalizar a criação do _JDBC Connections Pool_.
+**Passo 3:** Após informar os dados, pressione o botão _Next_ e preencha o restante das informações conforme a Figura 3, 4 e 5 para finalizar a criação do _JDBC Connections Pool_.
 
 ![Figura 3](https://github.com/feliperodriguesprado/prototypes/blob/master/documents/datasource_postgresql_glassfish/step_3_part_1.png)
 _Figura 3_
